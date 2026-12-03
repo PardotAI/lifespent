@@ -709,7 +709,7 @@ RES_CORE = [
      "Look up the original word behind an English one, see where else it appears, and check its range of meaning.", "Every unit: Word study"),
 ]
 RES_DEEPER = [
-    ("bi-headphones", "The Table podcast", "Podcast · DTS", "https://voice.dts.edu/tablepodcast/",
+    ("bi-headphones", "The Table podcast", "Podcast · DTS", "https://voice.dts.edu/podcast-shows/the-table",
      "Short conversations with Dallas Seminary scholars on faith questions.", [1, 6, 7]),
     ("bi-file-earmark-text", "Poythress, Logic", "Book · free PDF", "https://frame-poythress.org/wp-content/uploads/2013/07/BLogicFinal.pdf",
      "A God-centered approach to logic: why reasoning works and how arguments fail.", [2, 9]),
@@ -717,8 +717,8 @@ RES_DEEPER = [
      "Calvin's Institutes, Warfield, Machen and Pascal, free to read online.", [2, 3]),
     ("bi-journal-text", "Frame and Poythress articles", "Articles", "https://frame-poythress.org",
      "Free essays on apologetics and theology, including Frame on presuppositional apologetics.", [4]),
-    ("bi-camera-video", "DTS free courses", "Video lectures · DTS", "https://voice.dts.edu/free-courses/",
-     "Full graduate courses, including Bible introduction, the Gospels and Acts, and Greek and Hebrew basics.", [6, 8]),
+    ("bi-camera-video", "DTS free courses", "Online courses · DTS", "https://courses.dts.edu/",
+     "Free self-paced courses, including Can You Trust the Bible?, the Life of Christ, Acts, and New Testament backgrounds.", [6, 8]),
     ("bi-bookmark", "Constable's Expository Notes", "Commentary · DTS", "https://soniclight.com/constable-notes/",
      "Verse-by-verse notes on every book of the Bible from Dr. Thomas Constable.", [10]),
     ("bi-mortarboard", "Essentials of Christian Apologetics", "Course · BiblicalTraining.org", "https://www.biblicaltraining.org/learn/foundations/th201-essentials-of-christian-apologetics",

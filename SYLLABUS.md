@@ -22,8 +22,8 @@ This course explores how beautifully Scripture is woven together and how its tru
 - BiblicalTraining.org, *Essentials of Christian Apologetics* (Ronald Nash): https://www.biblicaltraining.org/learn/foundations/th201-essentials-of-christian-apologetics
 - CCEL (public domain): Calvin's *Institutes* Bk 1, Warfield's *Inspiration and Authority of the Bible*, Machen's *Christianity and Liberalism*, Pascal's *Pensées*: https://www.ccel.org
 - **Dallas Theological Seminary (free):**
-  - DTS free courses, full graduate lectures: <https://voice.dts.edu/free-courses/>. Most useful here: *Theological Method and Bibliology* (ST101), *New Testament Introduction* (NT113), *Old Testament Prophets*, *Gospels*, *Life of Christ* (J. Dwight Pentecost), *Acts and Pauline Epistles*, and *Elements of Greek* / *Hebrew* for the word studies.
-  - *The Table* podcast (Hendricks Center), including "Apologetics and Legacy of Norman Geisler": <https://voice.dts.edu/tablepodcast/>
+  - DTS free courses (DTS Global Institute): <https://courses.dts.edu/>. Most useful here: *Can You Trust the Bible?*, *Theological Method: Scripture and Tradition*, *Historical Backgrounds for the New Testament*, *The Life of Christ*, *Intro to the Prophets*, and *Acts*.
+  - *The Table* podcast (Hendricks Center), including "Apologetics and Legacy of Norman Geisler": <https://voice.dts.edu/podcast-shows/the-table>
   - Dr. Thomas Constable's Expository Notes (DTS emeritus), free for every book: <https://soniclight.com/constable-notes/>
 - Optional purchases: Geisler, *Baker Encyclopedia of Christian Apologetics* (classical/evidential, DTS tradition); Bahnsen, *Always Ready*; Frame, *Apologetics: A Justification of Christian Belief*
 
@@ -46,7 +46,7 @@ This course explores how beautifully Scripture is woven together and how its tru
   - **2 Tim 2:24–25.** How to argue: kind, patient, not quarrelsome, correcting with gentleness. Use these as a lens next to 1 Pet 3:15.
   - **Col 4:6.** One verse on speech "seasoned with salt." It's short on purpose and it's foundational to every unit.
 - **Words:** *apologia* (defense), *elpis* (hope), *prautēs* (gentleness), *phobos* (fear/reverence)
-- **Supplement:** DTS *The Table*, "Helping Your Church Explore Faith Questions" (Mikel Del Rosario) — [Listen to the episode](https://voice.dts.edu/tablepodcast/apologetics-in-the-church/)
+- **Supplement:** DTS *The Table*, "Helping Your Church Explore Faith Questions" (Mikel Del Rosario) — [Listen to the episode](https://voice.dts.edu/podcast-episodes/apologetics-in-the-church)
 - **Questions:** What was an *apologia* in a first-century courtroom? Why does Peter put "set apart Christ as Lord" *before* "give a defense"? Who is being defended: the believer, the gospel, or God?
 - **Posture:** How should these texts shape the apologist's tone and conduct?
 - **Paper:** "Apologetics is first an act of worship, then an act of argument."
@@ -115,7 +115,7 @@ This course explores how beautifully Scripture is woven together and how its tru
   - **2 Pet 1:16–21.** Peter says they didn't follow clever myths; they were eyewitnesses. Then he grounds prophecy in God rather than human will. Both halves matter here.
   - **Deut 19:15.** A matter stands on two or three witnesses. This is the legal standard the NT writers are working with.
 - **Words:** *martys* / *martyria* (witness), *autoptēs* (eyewitness), *asphaleia* (certainty), *mythos* (story, fable)
-- **Supplement:** DTS *The Table*, "Reliability of the New Testament" (Darrell Bock with Dan Wallace) — [Listen to the episode](https://voice.dts.edu/tablepodcast/reliability-new-testament/). Alternative: selected lessons from DTS's free course [*Can You Trust the Bible?*](https://courses.dts.edu/courses/can-you-trust-the-bible)
+- **Supplement:** DTS *The Table*, "Reliability of the New Testament" (Darrell Bock with Dan Wallace) — [Listen to the episode](https://voice.dts.edu/podcast-episodes/reliability-new-testament). Alternative: selected lessons from DTS's free course [*Can You Trust the Bible?*](https://courses.dts.edu/courses/can-you-trust-the-bible)
 - **Questions:** What does Luke claim about his method? Why does John state his purpose so explicitly? How does Peter set eyewitness testimony against "cleverly devised myths"? What does manuscript evidence establish about the *wording* we have, and how is that a separate question from whether the *witnesses* are trustworthy?
 - **Posture:** How should these texts shape the apologist's tone and conduct?
 - **Paper:** How do these passages characterize the New Testament writings—as orderly account, eyewitness testimony, proclamation, or some combination? What do those claims establish, and what still must be tested?
@@ -129,7 +129,7 @@ This course explores how beautifully Scripture is woven together and how its tru
   - **Acts 2:22–36.** Peter's first sermon, seven weeks later, in the city where it happened. He appeals to what his audience already knows.
   - **Acts 17:30–31.** In Athens Paul names the resurrection as God's proof to everyone. It ties the event to the call to repent.
 - **Words:** *egeirō* / *anastasis* (raise / resurrection), *ōphthē* ("He appeared"), *paradidōmi* (deliver, as tradition), *aparchē* (firstfruits)
-- **Supplement:** DTS *The Table*, "Investigating the Resurrection of Jesus" (Darrell Bock) — [Listen to the episode](https://voice.dts.edu/tablepodcast/investigating-resurrection-jesus/)
+- **Supplement:** DTS *The Table*, "Investigating the Resurrection of Jesus" (Darrell Bock) — [Listen to the episode](https://voice.dts.edu/podcast-episodes/investigating-resurrection-jesus)
 - **Questions:** Outline Paul's argument in 15:1–11 and 15:12–19. Why does he list living witnesses? What is at stake "if Christ has not been raised"?
 - **Posture:** How should these texts shape the apologist's tone and conduct?
 - **Paper:** Lay out 1 Corinthians 15:12–19 as a conditional or reductio argument. Identify each premise, each consequence Paul draws, and what the argument assumes versus what it attempts to establish.
@@ -143,7 +143,7 @@ This course explores how beautifully Scripture is woven together and how its tru
   - **Rom 8:18–39.** Paul weighs present suffering against future glory and says nothing can separate you from God's love.
   - **Gen 50:20.** "You meant evil against me, but God meant it for good." One event, two intentions.
 - **Words:** *tām* (blameless), *ʾĕmûnāh* (faithfulness, Hab 2:4), *dikaioō* (justify, declare righteous)
-- **Supplement:** DTS BE547, Unit 4, Video 7: "The Undeserved Suffering of Job" (Larry Waters) — [Watch lecture](https://media.dts.edu/player/?course=BE547&unit=4&video=7) · [Read transcript](https://media.dts.edu/player/print-transcript.aspx?course=BE547&language=en-US&unit=4&video=7). Optional: Unit 8, Video 1, "Intro to the Problem of Evil and Suffering" (Doug Blount) — [Watch lecture](https://media.dts.edu/player/?course=BE547&unit=8&video=1) · [Read transcript](https://media.dts.edu/player/print-transcript.aspx?course=BE547&language=en-US&unit=8&video=1); DTS Voice, ["Why Does God Allow Suffering?"](https://voice.dts.edu/article/why-does-god-allow-suffering-dallas-theological-seminary/)
+- **Supplement:** DTS BE547, Unit 4, Video 7: "The Undeserved Suffering of Job" (Larry Waters) — [Watch lecture](https://media.dts.edu/player/?course=BE547&unit=4&video=7) · [Read transcript](https://media.dts.edu/player/print-transcript.aspx?course=BE547&language=en-US&unit=4&video=7). Optional: Unit 8, Video 1, "Intro to the Problem of Evil and Suffering" (Doug Blount) — [Watch lecture](https://media.dts.edu/player/?course=BE547&unit=8&video=1) · [Read transcript](https://media.dts.edu/player/print-transcript.aspx?course=BE547&language=en-US&unit=8&video=1); DTS Voice, ["Why Does God Allow Suffering?"](https://voice.dts.edu/magazine-article/why-does-god-allow-suffering-dallas-theological-seminary)
 - **Questions:** Why does God never tell Job about chapters 1–2? What changes in Habakkuk between 1:2 and 3:17–19? With Unit 7's case for the cross and the empty tomb in view, how do they reshape the question (Rom 8:18–39)?
 - **Posture:** How should these texts shape the apologist's tone and conduct?
 - **Paper:** What answer does God give Job, what explanation does He withhold, and is His response enough? Defend your answer from Job 38–42.
