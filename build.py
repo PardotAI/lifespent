@@ -612,7 +612,7 @@ def packet_dl(n):
     return (f'<div class="packet-dl"><i class="bi bi-tablet" aria-hidden="true"></i><div><strong>Study on your iPad</strong><br>'
             f'<span class="note">A printable workbook for this unit: the full passages, the word study, and space to write every answer. '
             f'Open it on an iPad, tap Share, and choose Notability or GoodNotes.</span></div>'
-            f'<a class="btn btn-quiet" href="../{f}" download><i class="bi bi-download" aria-hidden="true"></i> Download PDF <span class="note">({kb:,} KB)</span></a></div>')
+            f'<a class="btn btn-quiet" href="../{f}" download><i class="bi bi-download" aria-hidden="true"></i> Download study packet (PDF) <span class="note">{kb:,} KB</span></a></div>')
 
 
 def build_unit(u):
