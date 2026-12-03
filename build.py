@@ -603,6 +603,18 @@ def media_section(n):
             f'<span class="note">In production for this unit.</span></div></div>')
 
 
+def packet_dl(n):
+    """Study-packet download (PDFs built by ../tools/build_packets.py)."""
+    f = f"packets/unit-{n:02d}-study-packet.pdf"
+    if not (ROOT / f).exists():
+        return ""
+    kb = (ROOT / f).stat().st_size // 1024
+    return (f'<div class="packet-dl"><i class="bi bi-tablet" aria-hidden="true"></i><div><strong>Study on your iPad</strong><br>'
+            f'<span class="note">A printable workbook for this unit: the full passages, the word study, and space to write every answer. '
+            f'Open it on an iPad, tap Share, and choose Notability or GoodNotes.</span></div>'
+            f'<a class="btn btn-quiet" href="../{f}" download><i class="bi bi-download" aria-hidden="true"></i> Download PDF <span class="note">({kb:,} KB)</span></a></div>')
+
+
 def build_unit(u):
     n, f = u["n"], u["f"]
     pnum, pname = part_of(n)
@@ -665,6 +677,7 @@ def build_unit(u):
     </aside>
     <div class="col-lg-8 u-article">
       {video_feature(n)}
+      {packet_dl(n)}
       {content}
       {tracker}
       {pager}
