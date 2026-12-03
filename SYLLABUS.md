@@ -1,6 +1,6 @@
 # Biblical Apologetics: A 12-Week Self-Study
 
-**Student:** Dr. Tom Hastings · **Format:** self-paced, about 1 unit per week · **Workload:** expect 6–10 hours in heavier units (Units 4, 8, 11, 12) · **Draft v2.2, 2026-11-03 (revised with Emerald)**
+**Student:** Dr. Tom Hastings · **Format:** self-paced, about 1 unit per week · **Workload:** expect 6–10 hours in heavier units (Units 4, 8, 11, 12) · **v2.3, 2026-12-02 (DTS links updated for the new DTS website; revised with Emerald)**
 
 ## Purpose
 This course explores how beautifully Scripture is woven together and how its truths resound throughout. We study how God, Jesus, and the apostles presented the truth and **how you can share it too.**
